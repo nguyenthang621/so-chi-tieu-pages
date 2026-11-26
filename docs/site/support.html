@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="vi">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,90 +8,107 @@
   <meta name="description" content="Câu hỏi thường gặp và liên hệ hỗ trợ cho ứng dụng Sổ chi tiêu.">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-<main>
-  <header>
-    <img src="logo.png" alt="">
-    <div>
-      <div class="name">Sổ chi tiêu</div>
-      <div class="sub">Nói là ghi, chia nhóm, nhắc nợ</div>
+  <main>
+    <header>
+      <img src="logo.png" alt="">
+      <div>
+        <div class="name">Sổ chi tiêu</div>
+        <div class="sub">Nói là ghi, chia nhóm, nhắc nợ</div>
+      </div>
+    </header>
+    <nav>
+      <a href="privacy.html">Quyền riêng tư</a>
+      <a href="support.html" aria-current="page">Hỗ trợ</a>
+    </nav>
+
+    <h1>Hỗ trợ</h1>
+    <p class="meta">Cần giúp đỡ? Xem các câu hỏi thường gặp bên dưới hoặc gửi email cho chúng tôi.</p>
+
+    <div class="card key">
+      <strong>Liên hệ:</strong> <a href="mailto:nthang621@gmail.com">nthang621@gmail.com</a><br>
+      Khi gửi, hãy ghi đời iPhone, phiên bản iOS và mô tả ngắn các bước gặp lỗi. Chúng tôi thường trả lời trong 2 ngày
+      làm việc.
     </div>
-  </header>
-  <nav>
-    <a href="privacy.html">Quyền riêng tư</a>
-    <a href="support.html" aria-current="page">Hỗ trợ</a>
-  </nav>
 
-  <h1>Hỗ trợ</h1>
-  <p class="meta">Cần giúp đỡ? Xem các câu hỏi thường gặp bên dưới hoặc gửi email cho chúng tôi.</p>
+    <h2>Câu hỏi thường gặp</h2>
 
-  <div class="card key">
-    <strong>Liên hệ:</strong> <a href="mailto:nthnag621@gmail.com">nthnag621@gmail.com</a><br>
-    Khi gửi, hãy ghi đời iPhone, phiên bản iOS và mô tả ngắn các bước gặp lỗi. Chúng tôi thường trả lời trong 2 ngày làm việc.
-  </div>
+    <details>
+      <summary>Dữ liệu của tôi được lưu ở đâu?</summary>
+      <p>Chỉ trên điện thoại của bạn. Ứng dụng không có tài khoản và không gửi dữ liệu lên máy chủ nào. Xem thêm ở <a
+          href="privacy.html">Chính sách quyền riêng tư</a>.</p>
+    </details>
 
-  <h2>Câu hỏi thường gặp</h2>
+    <details>
+      <summary>Đổi điện thoại thì có mất dữ liệu không?</summary>
+      <p>Dữ liệu nằm trong bản sao lưu iPhone. Nếu bạn chuyển sang máy mới bằng bản sao lưu iCloud, bằng máy tính hoặc
+        bằng tính năng chuyển dữ liệu của iPhone, dữ liệu sẽ đi theo. Nếu cài mới mà không khôi phục từ bản sao lưu, dữ
+        liệu cũ không có trên máy mới.</p>
+    </details>
 
-  <details>
-    <summary>Dữ liệu của tôi được lưu ở đâu?</summary>
-    <p>Chỉ trên điện thoại của bạn. Ứng dụng không có tài khoản và không gửi dữ liệu lên máy chủ nào. Xem thêm ở <a href="privacy.html">Chính sách quyền riêng tư</a>.</p>
-  </details>
+    <details>
+      <summary>Nút micro không hoạt động</summary>
+      <ul>
+        <li>Vào <strong>Cài đặt → Sổ chi tiêu</strong>, bật <strong>Micro</strong> và <strong>Nhận dạng giọng
+            nói</strong>.</li>
+        <li>Kiểm tra kết nối mạng: một số máy cần mạng để nhận dạng tiếng Việt.</li>
+        <li>Bạn luôn có thể gõ câu vào ô bên dưới thay cho nói.</li>
+      </ul>
+    </details>
 
-  <details>
-    <summary>Đổi điện thoại thì có mất dữ liệu không?</summary>
-    <p>Dữ liệu nằm trong bản sao lưu iPhone. Nếu bạn chuyển sang máy mới bằng bản sao lưu iCloud, bằng máy tính hoặc bằng tính năng chuyển dữ liệu của iPhone, dữ liệu sẽ đi theo. Nếu cài mới mà không khôi phục từ bản sao lưu, dữ liệu cũ không có trên máy mới.</p>
-  </details>
+    <details>
+      <summary>Nói thế nào để app hiểu đúng?</summary>
+      <p>Cứ kể tự nhiên, mỗi khoản có số tiền là được. Ví dụ:</p>
+      <ul>
+        <li>“Trưa ăn cơm tấm với Tài hết 90 nghìn chia đôi”</li>
+        <li>“Chiều cà phê 88k, của Tài là 39”</li>
+        <li>“Tối ăn lẩu với Tài, Trà và Thảo hết 590 nghìn”</li>
+      </ul>
+      <p>App hiểu “k”, “nghìn”, “triệu”, “1 triệu rưỡi”, “sáng nay”, “hôm qua”. Bạn luôn được xem lại và sửa trước khi
+        lưu.</p>
+    </details>
 
-  <details>
-    <summary>Nút micro không hoạt động</summary>
-    <ul>
-      <li>Vào <strong>Cài đặt → Sổ chi tiêu</strong>, bật <strong>Micro</strong> và <strong>Nhận dạng giọng nói</strong>.</li>
-      <li>Kiểm tra kết nối mạng: một số máy cần mạng để nhận dạng tiếng Việt.</li>
-      <li>Bạn luôn có thể gõ câu vào ô bên dưới thay cho nói.</li>
-    </ul>
-  </details>
+    <details>
+      <summary>Chia tiền nhóm và quyết toán thế nào?</summary>
+      <p>Ở tab <strong>Kế hoạch</strong>, mục <strong>Chia tiền nhóm</strong>, tạo nhóm bằng tên bạn bè (họ không cần
+        cài app). Sau đó ghi ai trả gì ngay ở tab <strong>Nhập vào</strong>, chọn <strong>Đi nhóm</strong>. Màn
+        <strong>Quyết toán</strong> cho biết ai cần chuyển cho ai. Bấm <strong>Đánh dấu đã trả</strong> khi đã chuyển,
+        hoặc bấm <strong>Excel</strong> để xuất file gửi cả nhóm.</p>
+    </details>
 
-  <details>
-    <summary>Nói thế nào để app hiểu đúng?</summary>
-    <p>Cứ kể tự nhiên, mỗi khoản có số tiền là được. Ví dụ:</p>
-    <ul>
-      <li>“Trưa ăn cơm tấm với Tài hết 90 nghìn chia đôi”</li>
-      <li>“Chiều cà phê 88k, của Tài là 39”</li>
-      <li>“Tối ăn lẩu với Tài, Trà và Thảo hết 590 nghìn”</li>
-    </ul>
-    <p>App hiểu “k”, “nghìn”, “triệu”, “1 triệu rưỡi”, “sáng nay”, “hôm qua”. Bạn luôn được xem lại và sửa trước khi lưu.</p>
-  </details>
+    <details>
+      <summary>Không nhận được thông báo nhắc nợ</summary>
+      <ul>
+        <li>Vào <strong>Cài đặt → Sổ chi tiêu → Thông báo</strong> và bật <strong>Cho phép thông báo</strong>.</li>
+        <li>Trong app, vào <strong>Cá nhân → Thông báo trên điện thoại</strong> và kiểm tra công tắc đã bật.</li>
+        <li>Khoản nợ cần có ngày hẹn trả thì mới được nhắc. Giờ nhắc chỉnh được trong khoản nợ hoặc ở mục <strong>Giờ
+            nhắc nợ</strong>.</li>
+      </ul>
+    </details>
 
-  <details>
-    <summary>Chia tiền nhóm và quyết toán thế nào?</summary>
-    <p>Ở tab <strong>Kế hoạch</strong>, mục <strong>Chia tiền nhóm</strong>, tạo nhóm bằng tên bạn bè (họ không cần cài app). Sau đó ghi ai trả gì ngay ở tab <strong>Nhập vào</strong>, chọn <strong>Đi nhóm</strong>. Màn <strong>Quyết toán</strong> cho biết ai cần chuyển cho ai. Bấm <strong>Đánh dấu đã trả</strong> khi đã chuyển, hoặc bấm <strong>Excel</strong> để xuất file gửi cả nhóm.</p>
-  </details>
+    <details>
+      <summary>Đổi màu giao diện hoặc ngôn ngữ</summary>
+      <p>Vào <strong>Cá nhân</strong>: chọn một trong 6 <strong>Màu chủ đề</strong>, hoặc chuyển giữa Tiếng Việt và
+        English ở mục <strong>Ngôn ngữ</strong>. Chế độ sáng/tối tự theo cài đặt của iPhone.</p>
+    </details>
 
-  <details>
-    <summary>Không nhận được thông báo nhắc nợ</summary>
-    <ul>
-      <li>Vào <strong>Cài đặt → Sổ chi tiêu → Thông báo</strong> và bật <strong>Cho phép thông báo</strong>.</li>
-      <li>Trong app, vào <strong>Cá nhân → Thông báo trên điện thoại</strong> và kiểm tra công tắc đã bật.</li>
-      <li>Khoản nợ cần có ngày hẹn trả thì mới được nhắc. Giờ nhắc chỉnh được trong khoản nợ hoặc ở mục <strong>Giờ nhắc nợ</strong>.</li>
-    </ul>
-  </details>
+    <details>
+      <summary>Xóa toàn bộ dữ liệu</summary>
+      <p>Vào <strong>Cá nhân → Xóa toàn bộ dữ liệu</strong>. Thao tác này không hoàn tác được, nên hãy chắc chắn trước
+        khi xóa.</p>
+    </details>
 
-  <details>
-    <summary>Đổi màu giao diện hoặc ngôn ngữ</summary>
-    <p>Vào <strong>Cá nhân</strong>: chọn một trong 6 <strong>Màu chủ đề</strong>, hoặc chuyển giữa Tiếng Việt và English ở mục <strong>Ngôn ngữ</strong>. Chế độ sáng/tối tự theo cài đặt của iPhone.</p>
-  </details>
+    <hr>
+    <p class="lang">English</p>
+    <h2>Support</h2>
+    <p>Sổ chi tiêu stores everything on your iPhone. There is no account and nothing to sign in to. For help, email <a
+        href="mailto:nthang621@gmail.com">nthang621@gmail.com</a> with your iPhone model, iOS version and the steps that
+      led to the problem. Microphone not working: allow Microphone and Speech Recognition in Settings → Sổ chi tiêu.
+      Missing reminders: allow notifications in Settings and make sure the debt has a due date.</p>
 
-  <details>
-    <summary>Xóa toàn bộ dữ liệu</summary>
-    <p>Vào <strong>Cá nhân → Xóa toàn bộ dữ liệu</strong>. Thao tác này không hoàn tác được, nên hãy chắc chắn trước khi xóa.</p>
-  </details>
-
-  <hr>
-  <p class="lang">English</p>
-  <h2>Support</h2>
-  <p>Sổ chi tiêu stores everything on your iPhone. There is no account and nothing to sign in to. For help, email <a href="mailto:nthnag621@gmail.com">nthnag621@gmail.com</a> with your iPhone model, iOS version and the steps that led to the problem. Microphone not working: allow Microphone and Speech Recognition in Settings → Sổ chi tiêu. Missing reminders: allow notifications in Settings and make sure the debt has a due date.</p>
-
-  <footer>© 2026 Nguyễn Đình Thắng · <a href="privacy.html">Quyền riêng tư</a></footer>
-</main>
+    <footer>© 2026 Nguyễn Đình Thắng · <a href="privacy.html">Quyền riêng tư</a></footer>
+  </main>
 </body>
+
 </html>
